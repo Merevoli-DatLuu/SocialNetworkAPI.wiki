@@ -42,12 +42,14 @@ Comment
 
 
 ### API References
-+ [API 1](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Signup-API)
-+ [API 2](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Signin-API)
-+ [API 3](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Add-a-new-todo-API)
-+ [API 4](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Update-a-todo)
-+ [API 5](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Delete-a-todo)
-+ [API 6](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Get-all-todos-API)
-+ [API 7](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Get-a-todo-API)
-+ [API 8](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/List-user-API)
-+ [API 9](https://github.com/Merevoli-DatLuu/entrace_test_to_do_api/wiki/Assign-a-todo-API)
+
+#### User
+1. [`/api/v1/user/register`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Register-API)     
+2. [`/api/v1/user/verify-user`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Verify-API)     
+3. [`/api/v1/user/login`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Login-API)     
+4. [`/api/v1/user/change_password`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Change-Password-API)     
+5. [`/api/v1/user/reset-password`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Reset-Password-API)     
+6. [`/api/v1/user/reset-comfirm-password`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Reset-Confirm-Password-API)     
+7. [`/api/v1/user/me`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Profile-API)     
+8. [`/api/v1/user/<user_id>`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-Detail-API)     
+9. [`/api/v1/user/`](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/wiki/User-List-API)     

@@ -39,7 +39,25 @@
             "is_active": true,
             "is_staff": true,
             "is_superuser": false
+        },
+        {
+            "id": 13,
+            "email": "qan86332@zwoho.com",
+            "first_name": "Dat",
+            "last_name": "Luu",
+            "age": 19,
+            "is_verified": true,
+            "date_joined": "2021-07-15T08:50:24.945871Z",
+            "last_login": "2021-07-15T08:54:18.937255Z",
+            "is_admin": false,
+            "is_active": true,
+            "is_staff": false,
+            "is_superuser": false
         }
     ]
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-list.png)

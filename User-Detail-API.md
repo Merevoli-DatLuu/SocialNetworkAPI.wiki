@@ -41,3 +41,7 @@
     }
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-detail.png)

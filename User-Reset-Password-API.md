@@ -26,3 +26,12 @@
     "message": "The valid code has been sent your inbox"
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-reset-password.png)
+
+**Hệ thống sẽ gửi OTP code qua hộp thư của người dùng**
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-reset-password-2.png)
+

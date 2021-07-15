@@ -1,4 +1,4 @@
-# user/me - Thay đổi mật khẩu tài khoản
+# user/me - Lấy thông tin người dùng hiện tại
 
 ## **HTTP/1.1 GET** ```/api/v1/user/me```
 

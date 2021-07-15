@@ -28,3 +28,7 @@
     "message": "Reset password successfully"
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-reset-confirm-password.png)

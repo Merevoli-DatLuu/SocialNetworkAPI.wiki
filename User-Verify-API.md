@@ -5,7 +5,7 @@
 * *Permission*: ```everyone```
 * *Require Logged In*: ```false```
 
-### Parameter:
+### Query Parameter:
 
 | Field       | Method | Type   | Description                       | Required                                 |
 |------------ |--------|--------|---------------------------------- |----------------------------------------- |
@@ -26,3 +26,11 @@
     'message': 'Activate successfully!'
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-verify-3.png)
+
+**Bấm vào link để xác thực**
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-verify-4.png)

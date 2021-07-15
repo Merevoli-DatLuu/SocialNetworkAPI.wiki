@@ -31,4 +31,14 @@
 }
 ```
 
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-register.png)
+
 **Sau khi đăng kí sẽ có email gửi đến hộp thư của người dùng để xác thực tài khoản**
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-verify-2.png)
+
+**Có thể sử dụng email 10 phút để test**
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-verify-3.png)

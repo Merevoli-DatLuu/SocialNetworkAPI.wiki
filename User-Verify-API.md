@@ -20,7 +20,7 @@
 
 ### Example:
 
-```json
+```
 {
     'status': 'success',
     'message': 'Activate successfully!'

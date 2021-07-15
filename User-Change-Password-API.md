@@ -29,3 +29,7 @@
     "message": "Change password successfully!"
 }
 ```
+
+### Images
+
+![](https://github.com/Merevoli-DatLuu/SocialNetworkAPI/blob/master/preview/user-change-password.png)
